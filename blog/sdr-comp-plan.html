@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your SDR Comp Plan Is Your Pipeline Strategy | Andrew Racine</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9f9f7;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+
+    header {
+      border-bottom: 1px solid #e5e5e5;
+      background: #fff;
+      padding: 0 2rem;
+    }
+
+    header .inner {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    header .site-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #1a1a1a;
+    }
+
+    header .site-name .mono { width: 30px; height: 30px; border-radius: 7px; background: #0a0a0a; color: #fff; display: grid; place-items: center; font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0; line-height: 1; flex-shrink: 0; }
+
+    nav a {
+      text-decoration: none;
+      color: #555;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover { color: #1a1a1a; }
+
+    .back-link {
+      max-width: 800px;
+      margin: 2rem auto 0;
+      padding: 0 2rem;
+    }
+
+    .back-link a {
+      font-size: 0.9rem;
+      color: #888;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .back-link a:hover { color: #4f46e5; }
+
+    article {
+      max-width: 800px;
+      margin: 2rem auto 4rem;
+      padding: 0 2rem;
+    }
+
+    .post-header {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .post-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: #888;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      background: #f0f0f0;
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 0.8rem;
+      color: #555;
+    }
+
+    .post-header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 1.5rem;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e5e5e5;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #4f46e5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .author-info .name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .post-body {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      padding: 2.5rem;
+      font-size: 1.05rem;
+      color: #333;
+    }
+
+    .post-body h2 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 2rem 0 0.75rem;
+    }
+
+    .post-body p {
+      margin-bottom: 1.25rem;
+    }
+
+    .post-body ul, .post-body ol {
+      margin: 0 0 1.25rem 1.5rem;
+    }
+
+    .post-body li { margin-bottom: 0.4rem; }
+
+    .post-body blockquote {
+      border-left: 4px solid #4f46e5;
+      padding: 0.5rem 1.25rem;
+      margin: 1.5rem 0;
+      color: #555;
+      font-style: italic;
+    }
+
+    .post-body code {
+      background: #f4f4f4;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.9em;
+    }
+
+    .post-footer {
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid #e5e5e5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .post-footer a {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #4f46e5;
+      text-decoration: none;
+    }
+
+    .post-footer a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 3rem 2rem;
+      color: #999;
+      font-size: 0.85rem;
+      border-top: 1px solid #e5e5e5;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="inner">
+      <a href="/" class="site-name"><span class="mono" aria-hidden="true">AR</span>Andrew Racine</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="back-link">
+    <a href="index.html">← Back to Blog</a>
+  </div>
+
+  <article>
+
+    <div class="post-header">
+      <div class="post-meta">
+        <time datetime="2026-12-07">December 7, 2026</time>
+        <span>·</span>
+        <span class="tag">Growth</span>
+        <span>·</span>
+        <span>4 min read</span>
+      </div>
+
+      <h1>Your SDR Comp Plan Is Your Pipeline Strategy</h1>
+
+      <div class="author">
+        <div class="avatar">AR</div>
+        <div class="author-info">
+          <div class="name">Andrew Racine</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="post-body">
+
+      <p>
+        Pay SDRs for meetings and you'll get meetings. You won't necessarily get pipeline.
+      </p>
+
+      <p>
+        Most teams know this in theory. Then they write a comp plan that pays per booked meeting anyway, because meetings are easy to count and easy to credit to one person. A quarter later the meeting number looks great, the AEs are complaining about no-shows and bad fits, and nobody can explain why pipeline is flat.
+      </p>
+
+      <h2>You Get What You Pay For</h2>
+
+      <p>
+        Charlie Munger said it better than anyone: &ldquo;Never, ever, think about something else when you should be thinking about the power of incentives.&rdquo; Before I blame a team, a channel or a buyer, I ask what they're actually rewarded for. When SDR output looks off, the comp plan is usually the first place I look.
+      </p>
+
+      <p>
+        A rep paid per meeting will push past a &ldquo;not interested.&rdquo; They'll book the person who was polite enough to say yes to get off the phone. They'll count the follow-up call as a second meeting if the rules allow it. I wouldn't call any of that bad behavior. The rep is responding rationally to the plan you wrote.
+      </p>
+
+      <p>
+        The cost shows up downstream. Meetings that were pushed into existence convert at a fraction of the rate of meetings with a real buying window behind them. One analysis I saved put it at under 12% from discovery to opportunity for coerced meetings, against 35% or more for meetings qualified on timeline. Then come the ghosting after the demo, the AE hours spent on accounts that were never going to buy, and a forecast that slips every month.
+      </p>
+
+      <h2>Why One Number Breaks</h2>
+
+      <p>
+        Goodhart's Law says that when a measure becomes a target, it stops being a good measure. Wells Fargo is the famous case. Employees opened millions of accounts customers never asked for, because the goal was accounts per customer. Mark Schaub calls this surrogation: the metric quietly replaces the goal it was supposed to stand for.
+      </p>
+
+      <p>
+        Meetings booked is a stand-in for &ldquo;we started a real conversation with an account that might buy.&rdquo; Pay on the stand-in long enough and people forget what it stood for.
+      </p>
+
+      <h2>Pair Every Target With a Counter-Metric</h2>
+
+      <p>
+        The fix I keep coming back to is simple to say and harder to run. Never set a target without a second metric that pulls the other way. The first number tells people what to push on. The second keeps them honest about how they get there.
+      </p>
+
+      <p>
+        A few pairs I like:
+      </p>
+
+      <ul>
+        <li><strong>Meetings booked, paired with meeting-to-opportunity rate.</strong> Volume with no conversion floor rewards bad meetings. Pay accelerators only when conversion clears the bar.</li>
+        <li><strong>Opportunities created, paired with AE acceptance.</strong> Let the AE accept or reject the opportunity after discovery, and only pay on the accepted ones.</li>
+        <li><strong>Pipeline dollars, paired with stage progression.</strong> An opportunity that hasn't moved in 60 days shouldn't count the same as one that has.</li>
+        <li><strong>Activity volume, paired with reply rate.</strong> A thousand emails nobody answers is a cost, and it burns the list for the next campaign.</li>
+      </ul>
+
+      <h2>Pay for Finding the Buying Window</h2>
+
+      <p>
+        The bigger shift is in what you ask SDRs to do. At any moment about 5% of accounts are in market. The other 95% aren't buying this quarter, however good the call is. Outbound can't manufacture interest in that 95%. What it can do is find out when their window opens.
+      </p>
+
+      <p>
+        So pay for that. Reward reps for capturing the things that predict a buying window: a contract end date, a new exec, a migration underway, a project that failed. Treat the CRM as an account-profiling database and plan to re-engage about 60 days before the window opens. A rep who learns that a target account's contract with a competitor ends in March has created more future pipeline than one who booked a meeting with a VP who said yes to end the call.
+      </p>
+
+      <p>
+        In practice that could mean a smaller payment per meeting and a bonus on meetings that become opportunities. You can also give credit for account intelligence the AE team confirms is real.
+      </p>
+
+      <h2>What I'd Check This Week</h2>
+
+      <ul>
+        <li><strong>Read your SDR comp plan as if you were the rep.</strong> Find the fastest way to max it out, because that's the behavior you'll get.</li>
+        <li><strong>Pull meeting-to-opportunity rate by rep.</strong> The top meeting bookers are often not the top pipeline creators.</li>
+        <li><strong>Ask your AEs which meetings they'd have declined.</strong> Their answer shows you what the plan is really rewarding.</li>
+        <li><strong>Look at every target in your marketing plan too.</strong> MQLs, cost per lead, click-through rate. Find the one with no counter-metric and give it one.</li>
+      </ul>
+
+      <p>
+        The comp plan is the strategy your team actually runs, whatever the strategy deck says. If you want pipeline, pay for pipeline and for the timing that creates it. Then give every number a partner, so it can't drift too far from the goal it was meant to measure.
+      </p>
+
+      <div class="post-footer">
+        <a href="index.html">← All posts</a>
+      </div>
+
+    </div>
+
+  </article>
+
+  <footer>
+    © 2026 Andrew Racine · All rights reserved
+  </footer>
+
+</body>
+</html>
